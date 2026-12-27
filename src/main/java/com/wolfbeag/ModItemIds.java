@@ -5,6 +5,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 
 public class ModItemIds {
+    public static final ResourceKey<Item> IRON_HORSESHOE = create("iron_horseshoe");
+
     public static ResourceKey<Item> create(String name){
         return ResourceKey.create(Registries.ITEM, Pucamodfest.id(name));
     }
