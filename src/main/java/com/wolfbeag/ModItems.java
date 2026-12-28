@@ -18,6 +18,12 @@ import static net.minecraft.core.Registry.register;
 
 
 public class ModItems {
+    public static final Item PUCA_AMULET = register(
+           ModItemIds.PUCA_AMULET,
+            Item::new,
+            new Item.Properties()
+                    .stacksTo(1)
+    );
 
     public static final Item CAVE_SCRAP = register(
             ModItemIds.CAVE_SCRAP,
