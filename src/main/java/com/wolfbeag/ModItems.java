@@ -18,12 +18,6 @@ import static net.minecraft.core.Registry.register;
 
 
 public class ModItems {
-    public static final Item PUCA_AMULET = register(
-           ModItemIds.PUCA_AMULET,
-            Item::new,
-            new Item.Properties()
-                    .stacksTo(1)
-    );
 
     public static final Item CAVE_SCRAP = register(
             ModItemIds.CAVE_SCRAP,
@@ -37,6 +31,14 @@ public class ModItems {
             new Item.Properties()
     );
 
+    public static final Item PUCA_AMULET = register(
+            ModItemIds.PUCA_AMULET,
+            Puca_amulet::new,
+            new Item.Properties()
+                    .durability(3)
+                    .stacksTo(1)
+    );
+
     public static final ResourceKey<CreativeModeTab> CUSTOM_CREATIVE_TAB_KEY = ResourceKey.create(
             BuiltInRegistries.CREATIVE_MODE_TAB.key(), Pucamodfest.id("creative_tab")
     );
@@ -47,6 +49,7 @@ public class ModItems {
             .displayItems((parameters, output) -> {
                 output.accept(ModItems.CAVE_SCRAP);
                 output.accept(ModItems.IRON_HORSESHOE);
+                output.accept(ModItems.PUCA_AMULET);
             })
             .build();
 
