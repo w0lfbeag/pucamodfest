@@ -3,8 +3,7 @@
 	"package": "com.wolfbeag.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"ExampleMixin",
-		"CameraMixin"
+		"ExampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

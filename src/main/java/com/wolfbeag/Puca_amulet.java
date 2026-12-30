@@ -1,5 +1,6 @@
 package com.wolfbeag;
 
+import com.mojang.authlib.minecraft.client.MinecraftClient;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -27,9 +28,10 @@ public class Puca_amulet extends Item {
                 new AttributeModifier(
                         Pucamodfest.id("Reduced_scale"), // the ID of your modifier, should be static so it can be removed
                         0.25, // how much to modify it
-                        AttributeModifier.Operation.ADD_VALUE // what operator to use, see the wiki page linked above
+                        AttributeModifier.Operation.ADD_VALUE
+
                 )
         );
-        return null;
+        return InteractionResult.SUCCESS;
     }
 }
